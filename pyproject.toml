@@ -1,0 +1,5 @@
+[project]
+name = "statetier-lab"
+version = "0.1.0"
+description = "Simulation of StateTier: run exact, rest compressed (arXiv:2612.07603)"
+requires-python = ">=3.9"
